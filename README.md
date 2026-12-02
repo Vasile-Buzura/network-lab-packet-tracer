@@ -2,6 +2,7 @@
 ## About this project
 This repository documents my learning journey in computer networking through the Cisco Networking Basics course.
 The goal is to build practical networking skills through hands-on exercises and network simulations.
+
 ## Learning Objectives
 1. Understand the fundamentals of networks.
 2. Identify network devices and their functions.
@@ -9,6 +10,7 @@ The goal is to build practical networking skills through hands-on exercises and 
 4. Learn basic network topologies.
 5. Practice configuring and connecting network devices.
 6. Develop problem-solving skills.
+
 ## Tools & Technologies
 * Cisco Packet Tracer
 * Cisco Networking Academy (Netacad.com)
